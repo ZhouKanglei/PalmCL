@@ -1,0 +1,9 @@
+torch>=2.0
+numpy<2
+opencv-python
+scipy
+scikit-learn
+timm==0.4.12
+pyyaml
+pillow
+matplotlib
